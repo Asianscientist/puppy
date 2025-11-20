@@ -1,7 +1,7 @@
 package puppy
 
 import (
-	"fmt",
+	"fmt"
 	"github.com/GoesToEleven/dog"
 )
 
